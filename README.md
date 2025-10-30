@@ -12,6 +12,5 @@
   
 </div>
 
-- 🔭 I’m currently working in a environment where I'm applying my skills in mechanical engineering in coordination with my computer science background.
-- 🌱 I’m currently practicing data science, software development, & project engineering
+- 🔭 I’m currently working full-time for Samsung Austin Semiconductor as a systems engineer. I am building my skills in mechanical engineering & computer science to design & implement systems to improve the efficiency & quality of the manufacturing facility. 
 - 📫 How to reach me: https://wmauz677.github.io/mauz-cv/
