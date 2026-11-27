@@ -1,16 +1,23 @@
-<div align="center">
+# Weston Mauz
 
-**Languages and Tools:**  
+CEO & Founder of [Morpheus Tech](https://morpheustech.net). I write the
+architecture and the code.
 
-<img height="50" src="assets/python.svg">
-<img height="50" src="assets/swift.svg">
-<img height="50" src="assets/swiftui.svg">
-<img height="50" src="assets/xcode.svg">
-<img height="50" src="assets/html.svg">
-<img height="50" src="assets/css.svg">
-<img height="50" src="assets/figma.svg">
-  
-</div>
+I build software on a simple conviction: your information belongs to you, and
+your records should outlive the software that made them.
 
-- 🔭 I’m currently working full-time for Samsung Austin Semiconductor as a systems engineer. I am building my skills in mechanical engineering & computer science to design & implement systems to improve the efficiency & quality of the manufacturing facility. 
-- 📫 How to reach me: https://wmauz677.github.io/mauz-cv/
+## What I'm working on
+
+**Aquila**: one home for the records of your life and work, as ordinary files on
+your own disk, bought once and owned outright. Search everything at once, and
+link anything to anything else. *Coming in 2027.*
+
+**[Morpheus Tech Lab](https://lab.morpheustech.net)**: our open-source work on
+cellular automata, math engines and simulation, built in the open with the
+community. Contributions welcome.
+
+## Elsewhere
+
+[morpheustech.net](https://morpheustech.net) ·
+[CV](https://wmauz677.github.io/mauz-cv/) ·
+[LinkedIn](https://www.linkedin.com/in/weston-mauz/)
